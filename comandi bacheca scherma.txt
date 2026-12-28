@@ -199,7 +199,6 @@ cp ~/Documents/App_bacheca_scherma/files\ react/Iscrizione.js ~/bacheca-scherma-
 cd ~/bacheca-scherma-app && npm run build
 cp -r ~/bacheca-scherma-app/build/. ~/bacheca-scherma/build/ && cd  ~/bacheca-scherma && firebase deploy --only hosting
 
-smtp://a7fd6a001@smtp-brevo.com:bsktupCmbz1l2X1@smtp-relay.brevo.com:587
 
 
 
