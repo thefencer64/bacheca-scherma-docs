@@ -73,7 +73,7 @@ App_bacheca_scherma/
 | `configCategorie` | FIS age category definitions (2025–2026 season) |
 | `configPrivacy` | Privacy policy versions (GDPR) |
 | `consensiPrivacy` | Immutable consent log |
-| `mail` | Email queue (Firestore extension) |
+| `mail` | Coda email: la Cloud Function `onMailCreata` (functions/mailSend.js) spedisce via SMTP Brevo; le credenziali sono nel secret `SMTP_CONNECTION_URI` |
 
 ## User Roles
 
